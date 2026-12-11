@@ -7,7 +7,6 @@ Repositório de estudos práticos em Node.js da trilha de desenvolvimento backen
 - **Node.js** (ES Modules)
 - **Axios** — Requisições HTTP (consulta de CEP)
 - **Dotenv** — Gerenciamento de variáveis de ambiente
-- **Nodemailer** — Envio de e-mails (próximas etapas)
 
 ## Estrutura do Projeto
 
